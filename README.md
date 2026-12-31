@@ -1,42 +1,24 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Zee, product designer who ships">
+</picture>
 
-<img src="assets/header.svg" width="100%" alt="Zee — product designer who ships" />
+I’m Zee. Most days I work on design systems and internal tools, and I build what I design. You can find me at [@madewithzee](https://x.com/madewithzee).
 
-<br/>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/process-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/process-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/process-dark.svg">
+  <img src="assets/process-light.svg" width="100%" alt="How I work: observe, sketch, design, build, ship, then feedback starts it again">
+</picture>
 
-[![X](https://img.shields.io/badge/@madewithzee-0e0c14?style=flat-square&logo=x&logoColor=ece9f5)](https://x.com/madewithzee)
-&nbsp;
-[![Studio](https://img.shields.io/badge/studio-Observant_Systems-f2c14e?style=flat-square&labelColor=0e0c14)](https://github.com/EnigmaticZee)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/toolkit-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/toolkit-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
+  <img src="assets/toolkit-light.svg" width="100%" alt="Toolkit. Design: Figma, design systems, prototyping, UX research, B2B and internal tools. Build: Swift, AppKit, C#, JavaScript, Vue, Rust, Python. AI: Claude Code, spec-driven builds, agent workflows.">
+</picture>
 
-</div>
-
----
-
-### Now shipping
-
-<a href="https://github.com/EnigmaticZee/PawsOff"><img src="assets/now-shipping.svg" width="100%" alt="Now shipping: Paws Off — pause your keyboard with one click. Free for macOS and Windows." /></a>
-
-```
-on the bench    a Mac duplicate-tab cleaner  ·  more under Observant Systems
-```
-
----
-
-### How I work
-
-<img src="assets/process.svg" width="100%" alt="Observe, sketch, design, build, ship — a problem is spotted, sketched, designed, coded and shipped, and feedback loops back to the start" />
-
----
-
-### Toolkit
-
-<img src="assets/toolkit.svg" width="100%" alt="Toolkit — Design: Figma, Design Systems, Prototyping, UX Research, B2B and Internal Tools. Build: Swift/SwiftUI, AppKit, C#/WPF, JavaScript, Vue. AI: Claude Code, spec-driven builds. Ships to macOS, Windows, iOS, Web." />
-
----
-
-<div align="center">
-
-**Designing in daylight, building in public.**<br/>
-If something here helped you, a ⭐ goes a long way.
-
-</div>
+Designing in daylight, building in public.

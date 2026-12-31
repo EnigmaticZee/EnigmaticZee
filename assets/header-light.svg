@@ -1,0 +1,56 @@
+<svg viewBox="0 0 842 300" xml:space="preserve" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Zee — product designer who ships">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bd4216" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#bd4216" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#c2d1c7"/>
+    </pattern>
+    <clipPath id="type0"><rect x="24" y="58" width="0" height="22"><animate attributeName="width" begin="0.4s" dur="0.36s" fill="freeze" calcMode="discrete" values="16.9;28.1;39.3;50.6;61.8;73.1;84.3"/></rect></clipPath>
+    <clipPath id="type2"><rect x="24" y="123" width="0" height="22"><animate attributeName="width" begin="0.4s" dur="0.66s" fill="freeze" calcMode="discrete" values="16.9;26.8;36.8;46.7;56.7;66.7;76.6;86.6;96.6;106.5;116.5;126.5"/></rect></clipPath>
+    <clipPath id="type4"><rect x="24" y="188" width="0" height="22"><animate attributeName="width" begin="2.0s" dur="0.96s" fill="freeze" calcMode="discrete" values="16.9;26.3;35.8;45.3;54.8;64.3;73.8;83.2;92.7;102.2;111.7;121.2;130.7;140.1;149.6;159.1;168.6"/></rect></clipPath>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="840" height="298" rx="12" fill="#fbfcf8" stroke="#c2d1c7"/>
+  <rect x="600" y="38" width="241" height="261" fill="url(#grid)"/>
+  <rect x="600" y="38" width="241" height="261" fill="url(#glow)"/>
+  <line x1="600" y1="38" x2="600" y2="299" stroke="#c2d1c7"/>
+
+  <!-- title bar -->
+  <path d="M1 13a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v25H1z" fill="#eaf1ea"/>
+  <line x1="1" y1="38" x2="841" y2="38" stroke="#c2d1c7"/>
+  <circle cx="24" cy="19.5" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="19.5" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="19.5" r="6" fill="#27c93f"/>
+  <text x="421.0" y="24" fill="#4b665c" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="12" text-anchor="middle">zee@observant-systems: ~/studio</text>
+  <text x="822" y="24" fill="#536b61" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="11" text-anchor="end">⌘ made by zee</text>
+
+  <!-- terminal -->
+  <g><text x="24" y="74" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="14"><tspan fill="#12734f" font-weight="bold">$</tspan><tspan fill="#14302a"> whoami</tspan></text></g>
+  <text x="24" y="99" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="14" ><tspan fill="#14302a" font-weight="bold">Zee</tspan><tspan fill="#4b665c">  // product designer who ships</tspan></text>
+  <g clip-path="url(#type2)"><text x="24" y="139" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="14"><tspan fill="#12734f" font-weight="bold">$</tspan><tspan fill="#14302a"> ls ~/studio</tspan></text></g>
+  <text x="24" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="14" opacity="0"><tspan fill="#bd4216">design-systems   b2b-tools   mac-apps   ai-native-builds</tspan><animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.25s" fill="freeze"/></text>
+  <g clip-path="url(#type4)"><text x="24" y="204" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="14"><tspan fill="#12734f" font-weight="bold">$</tspan><tspan fill="#14302a"> cat ~/.manifesto</tspan></text></g>
+  <text x="24" y="229" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="14" opacity="0"><tspan fill="#14302a">Design it. Build it. Ship it.</tspan><tspan fill="#8f5f00">  Less excess, more intention.</tspan><animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.25s" fill="freeze"/></text>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.6s" dur="0.01s" fill="freeze"/><text x="24" y="269" fill="#12734f" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="bold">$</text><rect x="38" y="256" width="8" height="16" fill="#12734f"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.501;1" dur="1s" repeatCount="indefinite"/></rect></g>
+
+  <!-- aperture -->
+  <g transform="translate(721 158)">
+    <circle r="90" fill="none" stroke="#c2d1c7" stroke-width="1" stroke-dasharray="2 6"/>
+    <circle r="78" fill="#eaf1ea" stroke="#c2d1c7" stroke-width="1"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1;0.9;1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <path d="M74.00 0.00A74 74 0 0 1 52.33 52.33L-13.77 19.66L4.17 23.64Z" fill="#bd4216" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/><path d="M52.33 52.33A74 74 0 0 1 0.00 74.00L-23.64 4.17L-13.77 19.66Z" fill="#e8713f" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/><path d="M0.00 74.00A74 74 0 0 1 -52.33 52.33L-19.66 -13.77L-23.64 4.17Z" fill="#bd4216" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/><path d="M-52.33 52.33A74 74 0 0 1 -74.00 0.00L-4.17 -23.64L-19.66 -13.77Z" fill="#e8713f" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/><path d="M-74.00 0.00A74 74 0 0 1 -52.33 -52.33L13.77 -19.66L-4.17 -23.64Z" fill="#bd4216" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/><path d="M-52.33 -52.33A74 74 0 0 1 -0.00 -74.00L23.64 -4.17L13.77 -19.66Z" fill="#e8713f" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/><path d="M-0.00 -74.00A74 74 0 0 1 52.33 -52.33L19.66 13.77L23.64 -4.17Z" fill="#bd4216" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/><path d="M52.33 -52.33A74 74 0 0 1 74.00 -0.00L4.17 23.64L19.66 13.77Z" fill="#e8713f" stroke="#fbfcf8" stroke-width="2" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <circle r="14.8" fill="#8f5f00">
+      <animate attributeName="r" values="11.8;17.8;11.8" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </circle>
+    <circle r="78" fill="none" stroke="#bd4216" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text y="114" fill="#4b665c" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="11" text-anchor="middle" letter-spacing="2">OBSERVANT SYSTEMS</text>
+  </g>
+</svg>
